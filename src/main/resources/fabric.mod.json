@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "dopamina",
+  "version": "1.0.0",
+  "name": "Dopamina",
+  "environment": "client",
+  "entrypoints": { "client": ["dopa.Dopamina"] },
+  "depends": { "fabricloader": ">=0.20.1", "minecraft": "~26.3", "fabric-api": "*", "java": ">=25" }
+}
